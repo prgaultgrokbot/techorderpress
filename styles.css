@@ -443,13 +443,16 @@ main:focus {
 
 .about-layout {
   display: grid;
+  grid-template-columns: minmax(12.5rem, 16.5rem) minmax(0, 1fr);
+  align-items: start;
   gap: 1.5rem 1.75rem;
 }
 
 .about-portrait {
-  margin: 0 auto;
+  margin: 0;
   width: 100%;
-  max-width: 16rem;
+  min-width: 0;
+  max-width: none;
   background: var(--white);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
@@ -459,6 +462,12 @@ main:focus {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.about-layout .stack {
+  min-width: 0;
+  max-width: none;
+  margin-inline: 0;
 }
 
 .band + .band {
@@ -591,27 +600,35 @@ main:focus {
   .shelf-layout {
     grid-template-columns: 8.5rem minmax(0, 1fr);
   }
-
-  .about-layout {
-    grid-template-columns: minmax(12rem, 16.5rem) minmax(0, 1fr);
-    align-items: start;
-  }
-
-  .about-portrait {
-    margin: 0;
-    max-width: none;
-  }
-
-  .about-layout .stack {
-    max-width: none;
-    margin-inline: 0;
-  }
 }
 
 @media (max-width: 800px) {
   .cards.two,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 900px) {
+  .about-layout {
+    grid-template-columns: minmax(12.5rem, 15rem) minmax(0, 1fr);
+    gap: 1.25rem 1.35rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-portrait {
+    margin: 0 auto;
+    max-width: 16rem;
+  }
+
+  .about-layout .stack {
+    max-width: 46rem;
+    margin-inline: auto;
   }
 }
 
