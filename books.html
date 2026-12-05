@@ -9,7 +9,6 @@
   <meta name="format-detection" content="telephone=no">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/source-code-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,38 +16,56 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="index.html">
-        <svg class="mark" viewBox="0 0 32 40" width="32" height="40" aria-hidden="true" focusable="false">
-          <rect width="32" height="40" fill="#17375E"/>
-          <rect x="3" y="3" width="26" height="34" fill="#ffffff"/>
-          <rect x="3" y="3" width="5" height="34" fill="#A32E2F"/>
-          <rect x="12" y="13" width="13" height="1.6" fill="#17375E"/>
-          <rect x="12" y="18" width="13" height="1.6" fill="#17375E"/>
-          <rect x="12" y="23" width="8" height="1.6" fill="#17375E"/>
+        <svg class="mark" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+          <rect width="16" height="16" fill="#A32E2F"/>
         </svg>
-        <span class="wordmark-text">Tech Order Press</span>
+        <span>Tech Order Press</span>
       </a>
       <nav aria-label="Primary">
-        <ol class="nav-list">
-          <li><a href="index.html"><span class="idx">01</span> Home</a></li>
-          <li><a href="books.html" aria-current="page"><span class="idx">02</span> Books</a></li>
-          <li><a href="about.html"><span class="idx">03</span> About</a></li>
-          <li><a href="contact.html"><span class="idx">04</span> Contact</a></li>
-        </ol>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="books.html" aria-current="page">Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </nav>
     </div>
   </header>
   <main id="main" tabindex="-1">
-    <div class="wrap">
-      <p class="kicker"><span class="num">02</span> Books</p>
-      <h1>Books</h1>
-      <p class="lede">Titles coming soon.</p>
-      <p class="intro">When a book is published, it will be listed here.</p>
-    </div>
+    <section class="page-hero">
+      <div class="wrap page-hero-inner">
+        <p class="eyebrow">Books</p>
+        <h1>Titles coming soon.</h1>
+        <p class="lede">The list is empty for now. It will fill in here when there is a book to share.</p>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <article class="card">
+          <h2>Check back</h2>
+          <p>Nothing is listed yet. Look in again later, or get in touch.</p>
+          <a class="btn btn-navy" href="contact.html">Get in touch</a>
+        </article>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p class="copy">© 2026 Tech Order Press, LLC.</p>
-      <p class="place">St. Petersburg, Florida</p>
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Tech Order Press</p>
+        <p class="footer-note">Independent publishing in St. Petersburg, Florida.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <p>© 2026 Tech Order Press, LLC.</p>
     </div>
   </footer>
 </body>
