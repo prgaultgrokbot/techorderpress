@@ -363,6 +363,77 @@ main:focus {
   margin-top: 1.25rem;
 }
 
+.book {
+  scroll-margin-top: 1.25rem;
+}
+
+.book-layout {
+  display: grid;
+  gap: 1.5rem 1.75rem;
+}
+
+.book-cover {
+  margin: 0;
+  max-width: 18rem;
+}
+
+.book-cover img,
+.shelf-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--navy);
+}
+
+.book-subtitle {
+  margin-top: 0.45rem;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+.book-byline {
+  margin-top: 0.4rem;
+}
+
+.book-facts {
+  margin-top: 1rem;
+}
+
+.book-facts p + p {
+  margin-top: 0.3rem;
+}
+
+.book-price {
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.book-desc {
+  margin-top: 1.15rem;
+}
+
+.book-order {
+  margin-top: 1.25rem;
+}
+
+.shelf-layout {
+  display: grid;
+  grid-template-columns: 7.25rem minmax(0, 1fr);
+  gap: 1.15rem 1.25rem;
+  align-items: start;
+}
+
+.shelf-cover {
+  display: block;
+  text-decoration: none;
+}
+
+.shelf-card .shelf-layout .btn {
+  margin-top: 1.25rem;
+}
+
+
 .stack {
   display: grid;
   gap: 1.15rem;
@@ -487,6 +558,21 @@ main:focus {
   }
 }
 
+@media (min-width: 801px) {
+  .book-layout {
+    grid-template-columns: minmax(12rem, 16.5rem) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .book-cover {
+    max-width: none;
+  }
+
+  .shelf-layout {
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 800px) {
   .cards.two,
   .contact-grid {
@@ -561,5 +647,10 @@ main:focus {
 
   .card {
     box-shadow: none;
+  }
+
+  .book-cover img,
+  .shelf-cover img {
+    background: none;
   }
 }
