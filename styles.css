@@ -367,6 +367,11 @@ main:focus {
   scroll-margin-top: 1.25rem;
 }
 
+.book + .book,
+.shelf-card + .shelf-card {
+  margin-top: 1.5rem;
+}
+
 .book-layout {
   display: grid;
   grid-template-columns: minmax(12.5rem, 15rem) minmax(0, 1fr);
